@@ -39,6 +39,10 @@ A comprehensive inventory management system with demand forecasting, optimizatio
 
 Uses `users.db` (SQLite). Tables: users, products, demand_history, sessions, low_stock_alerts. Schema migrates on first run.
 
+## Documentation
+
+- [System Architecture](ARCHITECTURE.md) - Detailed explanation of the system design.
+
 ## License
 
-MIT
+MIT - See [LICENSE](LICENSE) for details.
