@@ -40,5 +40,6 @@ The **Inventory Management Agent** is a Streamlit-based web application designed
 4. **Alerts** -> System checks `check_low_stock()` -> Triggers `send_email` if criteria met.
 
 ## Deployment
-- **Local**: Runs on `localhost:8501`.
-- **Production**: Capable of deployment on Streamlit Cloud or Docker container (requires volume mount for `users.db`).
+- **Live Demo**: [inventory-management-harsh-2706.streamlit.app](https://inventory-management-harsh-2706.streamlit.app/)
+- **Local**: Runs on `localhost:8501` via `streamlit run inventory_agent.py`.
+- **Environment**: Hosted on Streamlit Community Cloud (connected to GitHub repository).
